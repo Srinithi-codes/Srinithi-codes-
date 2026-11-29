@@ -161,6 +161,16 @@ A project focused on making college-related information and student support easi
 **Status:**  `Completed` 
 
 ---
+### 🎓 Project 03 - Attendance management system 
+
+**Tech Stack:** ## 🛠️ Tech Stack
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+- **Language:** Python
+- **IDE:** Visual Studio Code (VS Code)
 
 ## 📈 My Learning Journey
 
