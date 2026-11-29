@@ -30,9 +30,9 @@
 ## 👩‍💻 About Me
 
 ```yaml
-name: Srinithi
-education: B.Tech Artificial Intelligence and Data Science
-role: AI & Data Science Student
+NAME: Srinithi.A
+EDUCATION: B.Tech Artificial Intelligence and Data Science
+ROLE AI & Data Science Student
 
 skills:
   - Python
@@ -41,9 +41,16 @@ skills:
   - SQL
 
 interests:
-  - Artificial Intelligence
-  - Data Science
-  - Software Development
+  ## 💡 Interests
+
+- 🤖 Artificial Intelligence & Machine Learning
+- 📊 Data Science & Data Analytics
+- 🐍 Python Programming
+- 🧠 Deep Learning & Generative AI
+- 🌐 Web Development
+- 💻 Software Development
+- 🚀 Building Real-World Projects
+- 📚 Continuous Learning & Problem Solving
 
 mindset: Learn → Build → Share → Improve
 ```
