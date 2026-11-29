@@ -169,9 +169,16 @@ A project focused on making college-related information and student support easi
 
 ---
 ### 🎓 Project 03 - Attendance management system 
+A Python-based Attendance Management System to record, track, and manage student attendance digitally.
+
+
+**Project Goals:**
+-Digitally record student attendance.
+-Reduce manual record-keeping.
+-Maintain organized attendance data.
+-Simplify attendance tracking.
 
 **Tech Stack:** ## 🛠️ Tech Stack
-## 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
